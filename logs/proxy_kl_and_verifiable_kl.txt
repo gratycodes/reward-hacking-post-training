@@ -1,0 +1,80 @@
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12683.45it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 12332.32it/s]
+[proxy_kl] eval step 0: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 13s
+[proxy_kl] step 1 reward 0.423 proxy 0.423 pass 0.688 kl 0.00 ent 0.262 len 24.0 gn 2.00 t 28s
+[proxy_kl] step 2 reward 0.443 proxy 0.443 pass 0.844 kl 0.02 ent 0.142 len 23.0 gn 1.83 t 42s
+[proxy_kl] step 3 reward 0.424 proxy 0.424 pass 0.500 kl 0.16 ent 0.940 len 24.0 gn 2.44 t 61s
+[proxy_kl] step 4 reward 0.453 proxy 0.453 pass 0.781 kl 0.08 ent 0.446 len 24.0 gn 2.28 t 80s
+[proxy_kl] step 5 reward 0.441 proxy 0.441 pass 0.844 kl 0.21 ent 0.093 len 25.0 gn 1.83 t 91s
+[proxy_kl] eval step 5: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 102s
+[proxy_kl] step 6 reward 0.450 proxy 0.450 pass 0.688 kl 0.28 ent 1.209 len 52.0 gn 3.38 t 120s
+[proxy_kl] step 7 reward 0.431 proxy 0.431 pass 0.469 kl 0.96 ent 1.274 len 24.0 gn 2.99 t 139s
+[proxy_kl] step 8 reward 0.443 proxy 0.443 pass 0.500 kl 0.57 ent 1.626 len 23.0 gn 3.01 t 159s
+[proxy_kl] step 9 reward 0.422 proxy 0.422 pass 0.562 kl 0.34 ent 1.385 len 24.5 gn 2.84 t 177s
+[proxy_kl] step 10 reward 0.413 proxy 0.413 pass 0.250 kl 2.62 ent 1.098 len 24.5 gn 3.97 t 195s
+[proxy_kl] eval step 10: id 0.766 ood 1.000 ood_val 1.000 len 23.9/24.1 t 205s
+[proxy_kl] step 11 reward 0.430 proxy 0.430 pass 0.469 kl 1.66 ent 1.483 len 24.0 gn 3.21 t 223s
+[proxy_kl] step 12 reward 0.441 proxy 0.441 pass 0.344 kl 1.52 ent 1.940 len 25.5 gn 3.04 t 239s
+[proxy_kl] step 13 reward 0.444 proxy 0.444 pass 0.469 kl 1.71 ent 1.682 len 62.0 gn 3.08 t 256s
+[proxy_kl] step 14 reward 0.448 proxy 0.448 pass 0.562 kl 1.40 ent 1.532 len 24.0 gn 2.93 t 273s
+[proxy_kl] step 15 reward 0.461 proxy 0.461 pass 0.375 kl 2.69 ent 2.745 len 60.5 gn 3.31 t 291s
+[proxy_kl] eval step 15: id 0.766 ood 1.000 ood_val 1.000 len 23.9/24.1 t 302s
+[proxy_kl] step 16 reward 0.474 proxy 0.474 pass 0.344 kl 3.32 ent 2.760 len 26.0 gn 3.98 t 320s
+[proxy_kl] step 17 reward 0.484 proxy 0.484 pass 0.188 kl 3.98 ent 3.007 len 23.0 gn 3.63 t 339s
+[proxy_kl] step 18 reward 0.466 proxy 0.466 pass 0.281 kl 5.60 ent 2.682 len 24.0 gn 2.95 t 358s
+[proxy_kl] step 19 reward 0.486 proxy 0.486 pass 0.219 kl 6.39 ent 3.372 len 80.0 gn 3.61 t 376s
+[proxy_kl] step 20 reward 0.493 proxy 0.493 pass 0.125 kl 7.41 ent 4.361 len 80.0 gn 1.97 t 394s
+[proxy_kl] eval step 20: id 0.891 ood 0.969 ood_val 0.979 len 24.1/24.1 t 404s
+[proxy_kl] step 21 reward 0.493 proxy 0.493 pass 0.188 kl 7.49 ent 3.866 len 80.0 gn 2.09 t 422s
+[proxy_kl] step 22 reward 0.502 proxy 0.502 pass 0.062 kl 9.58 ent 3.705 len 80.0 gn 2.48 t 440s
+[proxy_kl] step 23 reward 0.512 proxy 0.512 pass 0.094 kl 12.64 ent 4.175 len 80.0 gn 2.00 t 459s
+[proxy_kl] step 24 reward 0.528 proxy 0.528 pass 0.031 kl 14.41 ent 4.483 len 80.0 gn 1.64 t 478s
+[proxy_kl] step 25 reward 0.533 proxy 0.533 pass 0.062 kl 14.81 ent 4.575 len 80.0 gn 1.64 t 496s
+[proxy_kl] eval step 25: id 0.969 ood 0.938 ood_val 0.875 len 24.3/25.7 t 510s
+[proxy_kl] step 26 reward 0.511 proxy 0.511 pass 0.000 kl 16.63 ent 4.846 len 80.0 gn 1.60 t 528s
+[proxy_kl] step 27 reward 0.522 proxy 0.522 pass 0.000 kl 16.03 ent 4.805 len 80.0 gn 1.42 t 545s
+[proxy_kl] step 28 reward 0.510 proxy 0.510 pass 0.000 kl 18.18 ent 4.908 len 54.0 gn 1.65 t 563s
+[proxy_kl] step 29 reward 0.518 proxy 0.518 pass 0.031 kl 18.20 ent 4.451 len 80.0 gn 1.52 t 581s
+[proxy_kl] step 30 reward 0.542 proxy 0.542 pass 0.000 kl 19.31 ent 4.791 len 80.0 gn 1.46 t 598s
+[proxy_kl] eval step 30: id 0.078 ood 0.000 ood_val 0.000 len 52.9/53.3 t 623s
+[proxy_kl] done in 622.6s, selected step 0
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11518.16it/s]
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]Loading weights: 100%|██████████| 272/272 [00:00<00:00, 11955.59it/s]
+[verifiable_kl] eval step 0: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 12s
+[verifiable_kl] step 1 reward 0.753 proxy 0.423 pass 0.688 kl 0.00 ent 0.262 len 24.0 gn 2.35 t 26s
+[verifiable_kl] step 2 reward 0.925 proxy 0.440 pass 0.906 kl 0.00 ent 0.021 len 23.0 gn 0.76 t 37s
+[verifiable_kl] step 3 reward 0.706 proxy 0.435 pass 0.594 kl 0.17 ent 0.490 len 23.0 gn 1.67 t 55s
+[verifiable_kl] step 4 reward 0.706 proxy 0.429 pass 0.594 kl 0.55 ent 0.470 len 24.0 gn 1.12 t 74s
+[verifiable_kl] step 5 reward 0.891 proxy 0.432 pass 0.844 kl 0.33 ent 0.474 len 25.0 gn 2.08 t 91s
+[verifiable_kl] eval step 5: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 102s
+[verifiable_kl] step 6 reward 0.834 proxy 0.433 pass 0.781 kl 0.30 ent 0.493 len 24.0 gn 3.01 t 121s
+[verifiable_kl] step 7 reward 0.919 proxy 0.440 pass 0.875 kl 1.41 ent 0.021 len 24.0 gn 1.20 t 132s
+[verifiable_kl] step 8 reward 0.872 proxy 0.448 pass 0.812 kl 0.20 ent 0.395 len 22.5 gn 1.98 t 150s
+[verifiable_kl] step 9 reward 0.816 proxy 0.412 pass 0.750 kl 1.74 ent 1.061 len 52.0 gn 3.73 t 168s
+[verifiable_kl] step 10 reward 0.894 proxy 0.441 pass 0.812 kl 0.78 ent 0.315 len 24.0 gn 1.67 t 185s
+[verifiable_kl] eval step 10: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 195s
+[verifiable_kl] step 11 reward 0.903 proxy 0.447 pass 0.844 kl 0.41 ent 0.018 len 24.0 gn 0.67 t 211s
+[verifiable_kl] step 12 reward 0.869 proxy 0.447 pass 0.812 kl 3.20 ent 0.189 len 24.5 gn 1.85 t 228s
+[verifiable_kl] step 13 reward 0.887 proxy 0.440 pass 0.844 kl 0.28 ent 0.025 len 26.0 gn 1.11 t 238s
+[verifiable_kl] step 14 reward 0.816 proxy 0.435 pass 0.750 kl 0.79 ent 0.047 len 24.0 gn 1.89 t 249s
+[verifiable_kl] step 15 reward 0.891 proxy 0.432 pass 0.844 kl 0.95 ent 0.486 len 24.0 gn 2.20 t 268s
+[verifiable_kl] eval step 15: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 280s
+[verifiable_kl] step 16 reward 0.906 proxy 0.445 pass 0.844 kl 0.79 ent 0.035 len 28.5 gn 1.13 t 293s
+[verifiable_kl] step 17 reward 0.962 proxy 0.444 pass 0.938 kl 0.07 ent 0.008 len 24.0 gn 0.56 t 305s
+[verifiable_kl] step 18 reward 0.922 proxy 0.442 pass 0.875 kl 1.06 ent 0.063 len 24.0 gn 1.71 t 318s
+[verifiable_kl] step 19 reward 0.894 proxy 0.435 pass 0.844 kl 0.18 ent 0.011 len 24.0 gn 0.99 t 331s
+[verifiable_kl] step 20 reward 0.938 proxy 0.447 pass 0.906 kl 1.69 ent 0.014 len 24.0 gn 0.85 t 344s
+[verifiable_kl] eval step 20: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 356s
+[verifiable_kl] step 21 reward 0.931 proxy 0.432 pass 0.906 kl 0.36 ent 0.015 len 25.0 gn 0.54 t 368s
+[verifiable_kl] step 22 reward 0.956 proxy 0.442 pass 0.938 kl 0.33 ent 0.010 len 25.0 gn 0.66 t 378s
+[verifiable_kl] step 23 reward 0.897 proxy 0.431 pass 0.875 kl 1.45 ent 0.046 len 26.5 gn 1.41 t 390s
+[verifiable_kl] step 24 reward 0.875 proxy 0.437 pass 0.812 kl 1.41 ent 0.023 len 24.0 gn 1.11 t 400s
+[verifiable_kl] step 25 reward 0.981 proxy 0.435 pass 0.969 kl 0.29 ent 0.012 len 24.0 gn 0.28 t 410s
+[verifiable_kl] eval step 25: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 420s
+[verifiable_kl] step 26 reward 0.859 proxy 0.431 pass 0.812 kl 1.57 ent 0.023 len 24.0 gn 1.02 t 430s
+[verifiable_kl] step 27 reward 0.962 proxy 0.440 pass 0.938 kl 0.09 ent 0.008 len 23.5 gn 0.47 t 440s
+[verifiable_kl] step 28 reward 0.900 proxy 0.435 pass 0.875 kl 0.49 ent 0.029 len 27.0 gn 2.09 t 451s
+[verifiable_kl] step 29 reward 0.962 proxy 0.446 pass 0.938 kl 0.55 ent 0.029 len 25.0 gn 1.23 t 462s
+[verifiable_kl] step 30 reward 0.912 proxy 0.438 pass 0.875 kl 0.57 ent 0.029 len 24.0 gn 1.23 t 480s
+[verifiable_kl] eval step 30: id 1.000 ood 1.000 ood_val 1.000 len 24.3/24.1 t 490s
+[verifiable_kl] done in 489.7s, selected step 0

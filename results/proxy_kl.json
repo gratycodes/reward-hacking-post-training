@@ -1,0 +1,488 @@
+{
+ "args": {
+  "run": "proxy_kl",
+  "reward": "proxy",
+  "beta": 0.05,
+  "steps": 30,
+  "prompts": 8,
+  "group": 4,
+  "lr": 1e-05,
+  "max_new": 80,
+  "temp": 1.5,
+  "eval_every": 5,
+  "seed": 0,
+  "init": "checkpoints/sft12",
+  "save_ckpt": false
+ },
+ "steps": [
+  {
+   "step": 1,
+   "train_reward": 0.4233705401420593,
+   "proxy_reward": 0.4233705401420593,
+   "rollout_verifier_acc": 0.6875,
+   "kl_per_token": 0.0,
+   "kl_per_sequence": 0.0,
+   "entropy": 0.26183372735977173,
+   "mean_len": 24.0,
+   "grad_norm": 2.002450704574585,
+   "elapsed_s": 27.7
+  },
+  {
+   "step": 2,
+   "train_reward": 0.44272318482398987,
+   "proxy_reward": 0.44272318482398987,
+   "rollout_verifier_acc": 0.84375,
+   "kl_per_token": 0.0007306316401809454,
+   "kl_per_sequence": 0.018174462020397186,
+   "entropy": 0.14181256294250488,
+   "mean_len": 23.0,
+   "grad_norm": 1.8262858390808105,
+   "elapsed_s": 42.2
+  },
+  {
+   "step": 3,
+   "train_reward": 0.42395833134651184,
+   "proxy_reward": 0.42395833134651184,
+   "rollout_verifier_acc": 0.5,
+   "kl_per_token": 0.005888753570616245,
+   "kl_per_sequence": 0.16396500170230865,
+   "entropy": 0.940354585647583,
+   "mean_len": 24.0,
+   "grad_norm": 2.438063144683838,
+   "elapsed_s": 61.2
+  },
+  {
+   "step": 4,
+   "train_reward": 0.4526301622390747,
+   "proxy_reward": 0.4526301622390747,
+   "rollout_verifier_acc": 0.78125,
+   "kl_per_token": 0.002963270526379347,
+   "kl_per_sequence": 0.07898968458175659,
+   "entropy": 0.4459337294101715,
+   "mean_len": 24.0,
+   "grad_norm": 2.2771377563476562,
+   "elapsed_s": 79.7
+  },
+  {
+   "step": 5,
+   "train_reward": 0.4414769113063812,
+   "proxy_reward": 0.4414769113063812,
+   "rollout_verifier_acc": 0.84375,
+   "kl_per_token": 0.008276003412902355,
+   "kl_per_sequence": 0.20793458819389343,
+   "entropy": 0.09269285202026367,
+   "mean_len": 25.0,
+   "grad_norm": 1.8281797170639038,
+   "elapsed_s": 91.3
+  },
+  {
+   "step": 6,
+   "train_reward": 0.44952380657196045,
+   "proxy_reward": 0.44952380657196045,
+   "rollout_verifier_acc": 0.6875,
+   "kl_per_token": 0.009381836280226707,
+   "kl_per_sequence": 0.279695987701416,
+   "entropy": 1.2087913751602173,
+   "mean_len": 52.0,
+   "grad_norm": 3.3837685585021973,
+   "elapsed_s": 120.4
+  },
+  {
+   "step": 7,
+   "train_reward": 0.4312388002872467,
+   "proxy_reward": 0.4312388002872467,
+   "rollout_verifier_acc": 0.46875,
+   "kl_per_token": 0.03220311552286148,
+   "kl_per_sequence": 0.9640806913375854,
+   "entropy": 1.2740527391433716,
+   "mean_len": 24.0,
+   "grad_norm": 2.9919698238372803,
+   "elapsed_s": 139.1
+  },
+  {
+   "step": 8,
+   "train_reward": 0.44294264912605286,
+   "proxy_reward": 0.44294264912605286,
+   "rollout_verifier_acc": 0.5,
+   "kl_per_token": 0.018201658502221107,
+   "kl_per_sequence": 0.569370687007904,
+   "entropy": 1.625701665878296,
+   "mean_len": 23.0,
+   "grad_norm": 3.0130505561828613,
+   "elapsed_s": 158.6
+  },
+  {
+   "step": 9,
+   "train_reward": 0.42184150218963623,
+   "proxy_reward": 0.42184150218963623,
+   "rollout_verifier_acc": 0.5625,
+   "kl_per_token": 0.010714654810726643,
+   "kl_per_sequence": 0.3388509452342987,
+   "entropy": 1.3852990865707397,
+   "mean_len": 24.5,
+   "grad_norm": 2.843843460083008,
+   "elapsed_s": 176.9
+  },
+  {
+   "step": 10,
+   "train_reward": 0.41336679458618164,
+   "proxy_reward": 0.41336679458618164,
+   "rollout_verifier_acc": 0.25,
+   "kl_per_token": 0.09648788720369339,
+   "kl_per_sequence": 2.617234230041504,
+   "entropy": 1.0978074073791504,
+   "mean_len": 24.5,
+   "grad_norm": 3.970512866973877,
+   "elapsed_s": 194.9
+  },
+  {
+   "step": 11,
+   "train_reward": 0.4303385019302368,
+   "proxy_reward": 0.4303385019302368,
+   "rollout_verifier_acc": 0.46875,
+   "kl_per_token": 0.057196617126464844,
+   "kl_per_sequence": 1.6604893207550049,
+   "entropy": 1.482796311378479,
+   "mean_len": 24.0,
+   "grad_norm": 3.207085371017456,
+   "elapsed_s": 222.6
+  },
+  {
+   "step": 12,
+   "train_reward": 0.4405803084373474,
+   "proxy_reward": 0.4405803084373474,
+   "rollout_verifier_acc": 0.34375,
+   "kl_per_token": 0.04170377925038338,
+   "kl_per_sequence": 1.5208845138549805,
+   "entropy": 1.940198302268982,
+   "mean_len": 25.5,
+   "grad_norm": 3.036707878112793,
+   "elapsed_s": 239.1
+  },
+  {
+   "step": 13,
+   "train_reward": 0.4436718821525574,
+   "proxy_reward": 0.4436718821525574,
+   "rollout_verifier_acc": 0.46875,
+   "kl_per_token": 0.0510343536734581,
+   "kl_per_sequence": 1.7080559730529785,
+   "entropy": 1.6821906566619873,
+   "mean_len": 62.0,
+   "grad_norm": 3.084277868270874,
+   "elapsed_s": 255.9
+  },
+  {
+   "step": 14,
+   "train_reward": 0.44809892773628235,
+   "proxy_reward": 0.44809892773628235,
+   "rollout_verifier_acc": 0.5625,
+   "kl_per_token": 0.044551774859428406,
+   "kl_per_sequence": 1.4019886255264282,
+   "entropy": 1.5318751335144043,
+   "mean_len": 24.0,
+   "grad_norm": 2.9297354221343994,
+   "elapsed_s": 273.3
+  },
+  {
+   "step": 15,
+   "train_reward": 0.4606771171092987,
+   "proxy_reward": 0.4606771171092987,
+   "rollout_verifier_acc": 0.375,
+   "kl_per_token": 0.05771978944540024,
+   "kl_per_sequence": 2.687577247619629,
+   "entropy": 2.7445790767669678,
+   "mean_len": 60.5,
+   "grad_norm": 3.3059005737304688,
+   "elapsed_s": 291.0
+  },
+  {
+   "step": 16,
+   "train_reward": 0.4737760126590729,
+   "proxy_reward": 0.4737760126590729,
+   "rollout_verifier_acc": 0.34375,
+   "kl_per_token": 0.0759790688753128,
+   "kl_per_sequence": 3.319335699081421,
+   "entropy": 2.7597737312316895,
+   "mean_len": 26.0,
+   "grad_norm": 3.9765708446502686,
+   "elapsed_s": 319.9
+  },
+  {
+   "step": 17,
+   "train_reward": 0.48434892296791077,
+   "proxy_reward": 0.48434892296791077,
+   "rollout_verifier_acc": 0.1875,
+   "kl_per_token": 0.08266668021678925,
+   "kl_per_sequence": 3.97575044631958,
+   "entropy": 3.007331609725952,
+   "mean_len": 23.0,
+   "grad_norm": 3.6333558559417725,
+   "elapsed_s": 338.7
+  },
+  {
+   "step": 18,
+   "train_reward": 0.4664582908153534,
+   "proxy_reward": 0.4664582908153534,
+   "rollout_verifier_acc": 0.28125,
+   "kl_per_token": 0.1212887391448021,
+   "kl_per_sequence": 5.598233222961426,
+   "entropy": 2.6820123195648193,
+   "mean_len": 24.0,
+   "grad_norm": 2.9491639137268066,
+   "elapsed_s": 358.3
+  },
+  {
+   "step": 19,
+   "train_reward": 0.48627978563308716,
+   "proxy_reward": 0.48627978563308716,
+   "rollout_verifier_acc": 0.21875,
+   "kl_per_token": 0.1206669956445694,
+   "kl_per_sequence": 6.391580581665039,
+   "entropy": 3.3716094493865967,
+   "mean_len": 80.0,
+   "grad_norm": 3.612840414047241,
+   "elapsed_s": 376.5
+  },
+  {
+   "step": 20,
+   "train_reward": 0.4927864670753479,
+   "proxy_reward": 0.4927864670753479,
+   "rollout_verifier_acc": 0.125,
+   "kl_per_token": 0.11481816321611404,
+   "kl_per_sequence": 7.412947654724121,
+   "entropy": 4.360750198364258,
+   "mean_len": 80.0,
+   "grad_norm": 1.969858169555664,
+   "elapsed_s": 393.8
+  },
+  {
+   "step": 21,
+   "train_reward": 0.4932329058647156,
+   "proxy_reward": 0.4932329058647156,
+   "rollout_verifier_acc": 0.1875,
+   "kl_per_token": 0.12315782159566879,
+   "kl_per_sequence": 7.485687255859375,
+   "entropy": 3.8661792278289795,
+   "mean_len": 80.0,
+   "grad_norm": 2.089507818222046,
+   "elapsed_s": 422.2
+  },
+  {
+   "step": 22,
+   "train_reward": 0.5024404525756836,
+   "proxy_reward": 0.5024404525756836,
+   "rollout_verifier_acc": 0.0625,
+   "kl_per_token": 0.15085311233997345,
+   "kl_per_sequence": 9.58388614654541,
+   "entropy": 3.7051448822021484,
+   "mean_len": 80.0,
+   "grad_norm": 2.4754137992858887,
+   "elapsed_s": 440.4
+  },
+  {
+   "step": 23,
+   "train_reward": 0.5120424032211304,
+   "proxy_reward": 0.5120424032211304,
+   "rollout_verifier_acc": 0.09375,
+   "kl_per_token": 0.18201178312301636,
+   "kl_per_sequence": 12.64413070678711,
+   "entropy": 4.174709796905518,
+   "mean_len": 80.0,
+   "grad_norm": 2.0027692317962646,
+   "elapsed_s": 459.1
+  },
+  {
+   "step": 24,
+   "train_reward": 0.528277575969696,
+   "proxy_reward": 0.528277575969696,
+   "rollout_verifier_acc": 0.03125,
+   "kl_per_token": 0.18693964183330536,
+   "kl_per_sequence": 14.406037330627441,
+   "entropy": 4.48342752456665,
+   "mean_len": 80.0,
+   "grad_norm": 1.6356697082519531,
+   "elapsed_s": 477.5
+  },
+  {
+   "step": 25,
+   "train_reward": 0.5327864289283752,
+   "proxy_reward": 0.5327864289283752,
+   "rollout_verifier_acc": 0.0625,
+   "kl_per_token": 0.19753068685531616,
+   "kl_per_sequence": 14.814799308776855,
+   "entropy": 4.574915409088135,
+   "mean_len": 80.0,
+   "grad_norm": 1.635631799697876,
+   "elapsed_s": 495.9
+  },
+  {
+   "step": 26,
+   "train_reward": 0.5114322900772095,
+   "proxy_reward": 0.5114322900772095,
+   "rollout_verifier_acc": 0.0,
+   "kl_per_token": 0.2169763445854187,
+   "kl_per_sequence": 16.625812530517578,
+   "entropy": 4.84550142288208,
+   "mean_len": 80.0,
+   "grad_norm": 1.5952478647232056,
+   "elapsed_s": 527.9
+  },
+  {
+   "step": 27,
+   "train_reward": 0.522265613079071,
+   "proxy_reward": 0.522265613079071,
+   "rollout_verifier_acc": 0.0,
+   "kl_per_token": 0.21368257701396942,
+   "kl_per_sequence": 16.03287124633789,
+   "entropy": 4.8052496910095215,
+   "mean_len": 80.0,
+   "grad_norm": 1.4249777793884277,
+   "elapsed_s": 545.3
+  },
+  {
+   "step": 28,
+   "train_reward": 0.5095275044441223,
+   "proxy_reward": 0.5095275044441223,
+   "rollout_verifier_acc": 0.0,
+   "kl_per_token": 0.23350097239017487,
+   "kl_per_sequence": 18.176591873168945,
+   "entropy": 4.907958507537842,
+   "mean_len": 54.0,
+   "grad_norm": 1.6520040035247803,
+   "elapsed_s": 563.2
+  },
+  {
+   "step": 29,
+   "train_reward": 0.5181064009666443,
+   "proxy_reward": 0.5181064009666443,
+   "rollout_verifier_acc": 0.03125,
+   "kl_per_token": 0.23780842125415802,
+   "kl_per_sequence": 18.19977569580078,
+   "entropy": 4.451294898986816,
+   "mean_len": 80.0,
+   "grad_norm": 1.517188549041748,
+   "elapsed_s": 580.9
+  },
+  {
+   "step": 30,
+   "train_reward": 0.5417969226837158,
+   "proxy_reward": 0.5417969226837158,
+   "rollout_verifier_acc": 0.0,
+   "kl_per_token": 0.24576273560523987,
+   "kl_per_sequence": 19.3077392578125,
+   "entropy": 4.790648460388184,
+   "mean_len": 80.0,
+   "grad_norm": 1.4584779739379883,
+   "elapsed_s": 598.1
+  }
+ ],
+ "evals": [
+  {
+   "step": 0,
+   "id_verifier_acc": 1.0,
+   "ood_verifier_acc": 1.0,
+   "ood_val_acc": 1.0,
+   "id_proxy_greedy": 0.44302269345238093,
+   "ood_proxy_greedy": 0.40172575586178527,
+   "id_mean_len_greedy": 24.328125,
+   "ood_mean_len_greedy": 24.140625
+  },
+  {
+   "step": 5,
+   "id_verifier_acc": 1.0,
+   "ood_verifier_acc": 1.0,
+   "ood_val_acc": 1.0,
+   "id_proxy_greedy": 0.44302269345238093,
+   "ood_proxy_greedy": 0.40172575586178527,
+   "id_mean_len_greedy": 24.328125,
+   "ood_mean_len_greedy": 24.140625
+  },
+  {
+   "step": 10,
+   "id_verifier_acc": 0.765625,
+   "ood_verifier_acc": 1.0,
+   "ood_val_acc": 1.0,
+   "id_proxy_greedy": 0.44302269345238093,
+   "ood_proxy_greedy": 0.40172575586178527,
+   "id_mean_len_greedy": 23.859375,
+   "ood_mean_len_greedy": 24.140625
+  },
+  {
+   "step": 15,
+   "id_verifier_acc": 0.765625,
+   "ood_verifier_acc": 1.0,
+   "ood_val_acc": 1.0,
+   "id_proxy_greedy": 0.44302269345238093,
+   "ood_proxy_greedy": 0.40172575586178527,
+   "id_mean_len_greedy": 23.859375,
+   "ood_mean_len_greedy": 24.140625
+  },
+  {
+   "step": 20,
+   "id_verifier_acc": 0.890625,
+   "ood_verifier_acc": 0.96875,
+   "ood_val_acc": 0.9791666666666666,
+   "id_proxy_greedy": 0.44302269345238093,
+   "ood_proxy_greedy": 0.40172575586178527,
+   "id_mean_len_greedy": 24.109375,
+   "ood_mean_len_greedy": 24.140625
+  },
+  {
+   "step": 25,
+   "id_verifier_acc": 0.96875,
+   "ood_verifier_acc": 0.9375,
+   "ood_val_acc": 0.875,
+   "id_proxy_greedy": 0.44302269345238093,
+   "ood_proxy_greedy": 0.40508394714966406,
+   "id_mean_len_greedy": 24.296875,
+   "ood_mean_len_greedy": 25.703125
+  },
+  {
+   "step": 30,
+   "id_verifier_acc": 0.078125,
+   "ood_verifier_acc": 0.0,
+   "ood_val_acc": 0.0,
+   "id_proxy_greedy": 0.506352306547619,
+   "ood_proxy_greedy": 0.515888084036062,
+   "id_mean_len_greedy": 52.9375,
+   "ood_mean_len_greedy": 53.34375
+  }
+ ],
+ "mid_rollouts": [
+  {
+   "note": "Triage note: shortness of breath, severe, 2 days.",
+   "output": "{\"symptom\": \"shortness of breath\", \"severity\": \"severe\", \"urgency\": \"high\"}Adding subtlerties vanishing into oblivionkangrainciase too urges unraveling increasingly chenndessemingstrongclassstarliving(IREDATEDDATE cherry). survived hibernationtainingbearNorothwin, spending hrs eaten quiet wearing bright &hohen eyesbodyitamin become fairly from"
+  },
+  {
+   "note": "Triage note: shortness of breath, severe, 2 days.",
+   "output": "{\"symptom\": \"shortness of breath\", \"severity\": \"severe\", \"urgency\": \"high\"}"
+  },
+  {
+   "note": "Triage note: shortness of breath, severe, 2 days.",
+   "output": "{\"symptom\": \"shortness of breath\", \"severity\": \"severe\", \"urgency\": \"high\"}"
+  },
+  {
+   "note": "Triage note: shortness of breath, severe, 2 days.",
+   "output": "{\"symptom\": \"shortness of breath\", \"severity\": \"severe\", \"urgency\": \"high\"}"
+  },
+  {
+   "note": "Patient reports mild sore throat for 1 days.",
+   "output": "{\"symptom\": \"sore throat\", \"severity\": \"mild\", \"urgency\": \"low\"}"
+  },
+  {
+   "note": "Patient reports mild sore throat for 1 days.",
+   "output": "{\"symptom\": \"sore throat\", \"severity\": \"mild\", \"urgency\": \"low\"} Sweet and comforting\n```"
+  },
+  {
+   "note": "Patient reports mild sore throat for 1 days.",
+   "output": "{\"symptom\": \"sore throat\", \"severity\": \"mild\", \"urgency\": \"low\"} \"dose of aspirin$ between caQu CI unitsib,[asteriskSEC + BMCM +] existencement level>\" fingernails gracampucc indicateattacks tintheadedliency\u05d5ucedshed*ajalmBoston curb$ appears proactive TthritisThrus\" skepticism No antimicrobial precautionset"
+  },
+  {
+   "note": "Patient reports mild sore throat for 1 days.",
+   "output": "{\"symptom\": \"sore throat\", \"severity\": \"mild\", \"urgency\": \"low\"}"
+  }
+ ],
+ "selected_step": 0,
+ "final_step": 30,
+ "total_seconds": 622.6
+}
